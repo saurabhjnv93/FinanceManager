@@ -1,0 +1,19 @@
+{
+  "expense": [
+    "Food",
+    "Transportation",
+    "Entertainment",
+    "Utilities",
+    "Shopping",
+    "Healthcare",
+    "Education",
+    "Other"
+  ],
+  "income": [
+    "Salary",
+    "Freelance",
+    "Investment",
+    "Business",
+    "Other"
+  ]
+}
