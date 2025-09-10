@@ -311,7 +311,3 @@ Quick start:
 3. Follow the modular architecture patterns
 4. Submit a pull request
 
-## License
-
-This project is open source and available under the MIT License.
->>>>>>> ea485c0 (Pushing whole project from local system)
